@@ -8,21 +8,22 @@
   "license": "MIT",
   "engines": {
     "node": ">=20.0.0",
-    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.1 <0.5.0-0"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/18477514055/dsh-isolated-workspaces.git"
+    "url": "git+https://github.com/shipyard-products/dsh-isolated-workspaces.git"
   },
-  "homepage": "https://github.com/18477514055/dsh-isolated-workspaces#readme",
+  "homepage": "https://github.com/shipyard-products/dsh-isolated-workspaces#readme",
   "bugs": {
-    "url": "https://github.com/18477514055/dsh-isolated-workspaces/issues"
+    "url": "https://github.com/shipyard-products/dsh-isolated-workspaces/issues"
   },
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./credentials-ro": "./lib/credentials-ro.js",
     "./sandbox": "./lib/sandbox-provider.js",
+    "./tenant-workspace": "./lib/tenant-workspace.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./locale/*.json": "./locale/*.json",
     "./package.json": "./package.json"
